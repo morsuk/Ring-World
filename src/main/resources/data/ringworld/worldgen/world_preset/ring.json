@@ -1,0 +1,76 @@
+{
+  "dimensions": {
+    "minecraft:overworld": {
+      "type": "minecraft:overworld",
+      "generator": {
+        "type": "ringworld:ring",
+        "ores": true,
+        "beyond": "repeat",
+        "repeat_from": 1,
+        "rings": [
+          {
+            "biome": "minecraft:plains",
+            "thickness": 512
+          },
+          {
+            "biome": "minecraft:nether_wastes",
+            "thickness": 768,
+            "top": "minecraft:netherrack",
+            "under": "minecraft:netherrack",
+            "filler": "minecraft:netherrack"
+          },
+          {
+            "biome": "minecraft:forest",
+            "thickness": 512
+          },
+          {
+            "biome": "twilightforest:forest",
+            "thickness": 768,
+            "fallback_biome": "minecraft:dark_forest"
+          },
+          {
+            "biome": "minecraft:desert",
+            "thickness": 512,
+            "top": "minecraft:sand",
+            "under": "minecraft:sandstone"
+          },
+          {
+            "biome": "minecraft:deep_ocean",
+            "thickness": 640,
+            "top": "minecraft:gravel",
+            "under": "minecraft:gravel",
+            "fluid_depth": 24
+          },
+          {
+            "biome": "minecraft:crimson_forest",
+            "thickness": 768,
+            "top": "minecraft:crimson_nylium",
+            "under": "minecraft:netherrack",
+            "filler": "minecraft:netherrack"
+          }
+        ]
+      }
+    },
+    "minecraft:the_nether": {
+      "type": "minecraft:the_nether",
+      "generator": {
+        "type": "minecraft:noise",
+        "biome_source": {
+          "type": "minecraft:multi_noise",
+          "preset": "minecraft:nether"
+        },
+        "settings": "minecraft:nether"
+      }
+    },
+    "minecraft:the_end": {
+      "type": "minecraft:the_end",
+      "generator": {
+        "type": "minecraft:noise",
+        "biome_source": {
+          "type": "minecraft:the_end"
+        },
+        "settings": "minecraft:end"
+      }
+    }
+  }
+}
